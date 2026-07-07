@@ -1,0 +1,217 @@
+/* Shared styling for all Navbars across the application */
+
+.admin-nav,
+.student-nav,
+.evaluator-nav,
+.mentor-nav,
+.public-nav {
+    background-color: #0f172a;
+    color: white;
+    padding: 0 40px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    position: sticky;
+    top: 0;
+    z-index: 2000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    gap: 24px;
+}
+
+.admin-nav-brand,
+.student-nav-brand,
+.evaluator-nav-brand,
+.mentor-nav-brand,
+.public-nav-brand {
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    margin: 0;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.admin-nav-brand span,
+.student-nav-brand span,
+.evaluator-nav-brand span,
+.mentor-nav-brand span,
+.public-nav-brand span {
+    color: #38bdf8;
+}
+
+.admin-nav-links,
+.student-nav-links,
+.evaluator-nav-links,
+.mentor-nav-links,
+.public-nav-links {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    height: 100%;
+    padding: 0;
+    margin: 0;
+    flex: 1;
+    justify-content: center;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.admin-nav-links::-webkit-scrollbar,
+.student-nav-links::-webkit-scrollbar,
+.evaluator-nav-links::-webkit-scrollbar,
+.mentor-nav-links::-webkit-scrollbar,
+.public-nav-links::-webkit-scrollbar {
+    display: none;
+}
+
+.admin-nav-link,
+.student-nav-link,
+.evaluator-nav-link,
+.mentor-nav-link,
+.public-nav-links a {
+    font-size: 13px;
+    font-weight: 500;
+    color: #94a3b8;
+    cursor: pointer;
+    text-decoration: none;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    height: auto !important;
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 2px 4px 2px !important;
+    border-bottom: 3px solid transparent !important;
+    transition: color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.admin-nav-link:hover,
+.student-nav-link:hover,
+.evaluator-nav-link:hover,
+.mentor-nav-link:hover,
+.public-nav-links a:hover {
+    color: #e2e8f0 !important;
+    border-color: rgba(56, 189, 248, 0.4) !important;
+    transform: translateY(-1px) !important;
+}
+
+.admin-nav-link.active,
+.student-nav-link.active,
+.evaluator-nav-link.active,
+.mentor-nav-link.active,
+.public-nav-links a.active,
+.evaluator-nav-links .active,
+.mentor-nav-links .active {
+    color: white !important;
+    border-color: #38bdf8 !important;
+    transform: translateY(-1px) !important;
+}
+
+.admin-nav-link.active::after,
+.student-nav-link.active::after,
+.evaluator-nav-link.active::after,
+.mentor-nav-link.active::after,
+.public-nav-links a.active::after {
+    display: none !important;
+}
+
+.admin-nav-user,
+.student-nav-user,
+.evaluator-nav-user,
+.mentor-nav-user {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+/* Notification Badge */
+.nav-notification {
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #94a3b8;
+    transition: color 0.2s;
+}
+
+.nav-notification:hover {
+    color: white;
+}
+
+.nav-notif-badge {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    background-color: #ef4444;
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    min-width: 14px;
+    height: 14px;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 4px;
+    box-sizing: border-box;
+}
+
+/* User Profile Dropdown */
+.nav-user-profile {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.nav-avatar {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: #475569;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.nav-dropdown {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    min-width: 160px;
+    overflow: hidden;
+    z-index: 1000;
+    border: 1px solid #e2e8f0;
+}
+
+.nav-dropdown-item {
+    padding: 12px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.2s;
+}
+
+.nav-dropdown-item:hover {
+    background-color: #f1f5f9;
+}
+
+.nav-dropdown-item.logout {
+    color: #ef4444;
+    border-top: 1px solid #f1f5f9;
+}
